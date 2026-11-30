@@ -1,11 +1,9 @@
 ---
 title: "Ganan PP y Vox: el giro económico que puede dejar miles de euros más en tu bolsillo"
-seoTitle: "Ganan PP y Vox: el giro que puede llenar tu bolsillo | Capitalia"
 description: "Ganan PP y Vox: rebajas de impuestos, fin de topes al alquiler y más margen para tu ahorro e inversión en España. Descubre qué cambia para tu dinero."
-slug: "ganan-pp-y-vox-giro-economico-bolsillo-ahorro"
-date: "2026-11-30"
-updatedDate: "2026-11-30"
-category: "Economía y Fiscalidad"
+pubDate: 2026-11-30
+updatedDate: 2026-11-30
+category: "fiscalidad"
 tags: ["elecciones", "impuestos", "IRPF", "vivienda", "ahorro", "inversión", "IBEX 35"]
 author: "Equipo Capitalia Finanzas"
 ---
