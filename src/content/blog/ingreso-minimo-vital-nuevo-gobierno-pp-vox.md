@@ -3,7 +3,7 @@ title: "Qué pasará con el Ingreso Mínimo Vital (IMV) tras el 29-N: qué propo
 description: "Hoy no cambia nada en el IMV. Analizamos qué proponen PP y Vox tras el 29-N, las cifras vigentes en 2026, la subida prevista para 2027 y cuándo se cobra el próximo pago."
 pubDate: 2026-12-02
 slug: "ingreso-minimo-vital-nuevo-gobierno-pp-vox"
-category: "Ayudas y Fiscalidad"
+category: "fiscalidad"
 ---
 
 **Hoy no cambia nada en el IMV.** El resultado del 29-N no modifica automáticamente la prestación, y quien ya la cobra la sigue cobrando con las reglas actuales. Cualquier cambio exige formar Gobierno y aprobar una reforma legal. Aquí tienes qué proponen PP y Vox, qué está confirmado y qué falta por concretar.
