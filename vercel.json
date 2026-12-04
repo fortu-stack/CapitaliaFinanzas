@@ -1,0 +1,15 @@
+{
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/blog/bizum-hacienda-2026",
+      "destination": "/blog/limites-bizum-transferencias-hacienda",
+      "permanent": true
+    },
+    {
+      "source": "/blog/primer-articulo",
+      "destination": "/blog",
+      "permanent": true
+    }
+  ]
+}
