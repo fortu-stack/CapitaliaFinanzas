@@ -2,7 +2,7 @@
 title: "¿Cómo calcular cuánto puedes ahorrar al mes? Método práctico y porcentajes reales"
 description: "Aprende a calcular tu capacidad de ahorro mensual paso a paso según tus ingresos y gastos fijos, con ejemplos por sueldo y consejos para hacer crecer ese dinero."
 pubDate: "2026-12-04"
-category: "Ahorro y Presupuesto"
+category: "inversion"
 tags: ["ahorro mensual", "finanzas personales", "presupuesto", "planificación financiera"]
 ---
 
