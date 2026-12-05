@@ -1,18 +1,20 @@
 ---
-title: "Impuestos al ahorro en las elecciones 2026: qué propone cada partido"
-description: "Comparamos de forma neutral qué plantean PSOE, PP, Vox y Frente Amplio sobre el IRPF del ahorro, cuentas, depósitos, Letras e inversión en España en 2026."
-canonical: "https://capitaliafinanzas.com/blog/fiscalidad-ahorro-elecciones-2026/"
+title: "Impuestos al ahorro tras las elecciones 2026: qué propone cada partido para tu IRPF"
+description: "Descubre cómo afectan las elecciones 2026 a tus cuentas remuneradas, depósitos, Letras e inversiones en España: comparativa de PSOE, PP, Vox y Frente Amplio."
+canonical: "https://capitaliafinanzas.com/blog/fiscalidad-ahorro-elecciones-2026"
 author: "Alberto Fortunato Martín"
 pubDate: 2026-11-27
 category: fiscalidad
 type: article
 ---
 
-# Fiscalidad del ahorro en las elecciones 2026: ¿qué propone cada partido para tus impuestos e inversiones?
-
 *Actualizado el 27 de noviembre de 2026 · Por Alberto Fortunato Martín, Capitalia Finanzas*
 
+**En resumen:** El resultado de las elecciones generales en España no cambia los tipos de interés oficiales —que fija el Banco Central Europeo—, pero sí puede modificar el IRPF que pagas por tus cuentas remuneradas, depósitos, Letras del Tesoro e inversiones a partir de futuras reformas legales. Mientras llegan o no cambios al BOE, tus intereses de 2026 siguen tributando según la escala vigente del ahorro (del **19 % al 30 %**).
+
 Las elecciones generales del 29 de noviembre de 2026 no cambian los tipos de interés oficiales: los fija el Banco Central Europeo, no el Gobierno. Lo que sí puede cambiar un nuevo Ejecutivo es cuánto se queda Hacienda de los intereses de tus cuentas remuneradas, depósitos y Letras del Tesoro, y de las ganancias de tus inversiones, además de los incentivos o impuestos que recaen sobre el sector financiero. Según los programas y anuncios publicados hasta ahora, las propuestas van desde dejar sin IRPF los primeros 6.000 € de ahorro hasta subir el impuesto a las rentas del ahorro más altas. Las comparamos sin tomar partido.
+
+---
 
 ## ¿Cómo tributan hoy tus ahorros e inversiones en España (2026)?
 
@@ -26,12 +28,14 @@ Los intereses de cuentas y depósitos, los dividendos y las plusvalías de las i
 
 Es una escala progresiva: cada tramo tributa a su tipo. Los intereses tributan desde el primer euro, sin mínimo exento.
 
-Cómo se cobra el impuesto depende del producto (puedes ver todos los detalles en nuestra guía sobre [cuentas remuneradas y Hacienda en España](/blog/cuentas-remuneradas-hacienda-espana)):
+Cómo se cobra el impuesto depende del producto (puedes ver todos los detalles en nuestra guía sobre <a href="/blog/cuentas-remuneradas-hacienda-espana" style="color: #2563eb; text-decoration: underline;">cuentas remuneradas y Hacienda en España</a>):
 
 - **Cuentas remuneradas y depósitos en España:** el banco retiene un 19 % en cada abono y lo comunica a Hacienda. Es un pago a cuenta que se ajusta en la declaración de la Renta.
 - **Letras del Tesoro:** el [Tesoro Público](https://www.tesoro.es/) las emite al descuento y no aplican retención. Cobras el importe íntegro y declaras el rendimiento en la Renta, en el año del vencimiento o de la venta.
 
 Un ejemplo sencillo: si cobras 400 € de intereses al año, Hacienda se queda 76 € (el 19 %) y a ti te quedan 324 €.
+
+---
 
 ## ¿Qué propone cada partido sobre impuestos al ahorro y la inversión?
 
@@ -74,15 +78,19 @@ Estos ejemplos son ilustrativos, parten de las propuestas tal y como se han desc
 - **Contribuyente con 60.000 € de rentas del ahorro:** hoy paga **12.680 €**. Con la propuesta de Vox, **11.540 €**. Con la de Frente Amplio, **13.030 €**. La del PSOE no le afecta, porque su tipo del 35 % solo se aplica por encima de 300.000 €.
 - **Contribuyente con 400.000 € de rentas del ahorro:** hoy paga **101.880 €**. Con la propuesta del PSOE, **106.880 €**; con la de Frente Amplio, **117.630 €**; con la de Vox, **100.740 €**.
 
+---
+
 ## ¿Pueden cambiar las elecciones la rentabilidad de las cuentas remuneradas o las Letras del Tesoro?
 
 Hay que distinguir entre **rentabilidad bruta** y **rentabilidad neta**.
 
-La **rentabilidad bruta** la marcan el BCE, que mantiene el tipo de depósito en el 2,50 % tras su subida de septiembre, el Euríbor y, en el caso de las Letras, las subastas del Tesoro Público. En la de noviembre, las Letras pagaron un 2,845 % a 6 meses y un 3,068 % a 12 meses, como detallamos en nuestra comparativa de [cuenta remunerada vs. Letras del Tesoro en 2026](/blog/cuenta-remunerada-vs-letras-del-tesoro-2026/). Un nuevo Gobierno no modifica estos tipos de forma directa, aunque las expectativas sobre la política fiscal pueden influir de manera indirecta en el coste de financiación del Estado.
+La **rentabilidad bruta** la marcan el BCE, que mantiene el tipo de depósito en el 2,50 % tras su subida de septiembre, el Euríbor y, en el caso de las Letras, las subastas del Tesoro Público. En la de noviembre, las Letras pagaron un 2,845 % a 6 meses y un 3,068 % a 12 meses, como detallamos en nuestra comparativa de <a href="/blog/cuenta-remunerada-vs-letras-del-tesoro-2026" style="color: #2563eb; text-decoration: underline;">cuenta remunerada vs. Letras del Tesoro en 2026</a>. Un nuevo Gobierno no modifica estos tipos de forma directa, aunque las expectativas sobre la política fiscal pueden influir de manera indirecta en el coste de financiación del Estado.
 
 La **rentabilidad neta** es la que te queda tras los impuestos, y esa sí depende del IRPF. Con 10.000 € al 3 % TAE, ganas 300 € brutos y hoy te quedan 243 € netos. Si tributaras al 0 %, como propone Vox para los primeros 6.000 € de ahorro, te quedarían los 300 €. En un depósito, un impuesto bancario más alto podría o no trasladarse a las ofertas de las entidades; es una incógnita que depende de cada banco.
 
 Una Letra del Tesoro a 12 meses comprada hoy se imputa en el ejercicio de su vencimiento, y le será de aplicación la norma vigente entonces.
+
+---
 
 ## ¿Conviene mover tus ahorros antes o después de votar?
 
@@ -90,12 +98,14 @@ En general, **no por motivos fiscales**. Un cambio en el IRPF requiere una ley a
 
 Qué sí conviene revisar, con independencia del resultado:
 
-- **Condiciones y comisiones:** comprueba si tu entidad mantiene el tipo promocional o te cobra mantenimiento, y revisa qué alternativas hay en nuestra selección de [mejores cuentas remuneradas de 2026](/blog/mejores-cuentas-remuneradas-2026/).
-- **El límite del Fondo de Garantía de Depósitos:** cubre hasta 100.000 € por titular y entidad, según el [Banco de España](https://www.bde.es/). Si superas esa cifra en una misma entidad, valora repartirlo o revisar [dónde guardar el fondo de emergencia en 2026](/blog/donde-guardar-el-fondo-de-emergencia-en-2026).
+- **Condiciones y comisiones:** comprueba si tu entidad mantiene el tipo promocional o te cobra mantenimiento, y revisa qué alternativas hay en nuestra selección de <a href="/blog/mejores-cuentas-remuneradas-2026" style="color: #2563eb; text-decoration: underline;">mejores cuentas remuneradas de 2026</a>.
+- **El límite del Fondo de Garantía de Depósitos:** cubre hasta 100.000 € por titular y entidad, según el [Banco de España](https://www.bde.es/). Si superas esa cifra en una misma entidad, valora repartirlo o revisar <a href="/blog/donde-guardar-el-fondo-de-emergencia-en-2026" style="color: #2563eb; text-decoration: underline;">dónde guardar el fondo de emergencia en 2026</a>.
 - **Vencimientos:** anota cuándo vencen tus Letras y depósitos, y cuándo terminan los tipos promocionales de tus cuentas.
 - **Tu situación fiscal:** repasa en la sede de la AEAT qué intereses y rendimientos figuran ya en tus datos fiscales.
 
 Evita tomar decisiones irreversibles solo por un programa electoral: las propuestas pueden cambiar durante la negociación, y no se sabe cuáles se aprobarán ni cuándo.
+
+---
 
 ## Preguntas frecuentes sobre impuestos al ahorro tras unas elecciones
 
