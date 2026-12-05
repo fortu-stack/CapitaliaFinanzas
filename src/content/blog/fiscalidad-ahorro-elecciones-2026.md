@@ -1,6 +1,6 @@
 ---
-title: "Impuestos al ahorro tras las elecciones 2026: qué propone cada partido para tu IRPF"
-description: "Descubre cómo afectan las elecciones 2026 a tus cuentas remuneradas, depósitos, Letras e inversiones en España: comparativa de PSOE, PP, Vox y Frente Amplio."
+title: "De pagar 0 % a subir al 35 %: así cambiarían tus impuestos al ahorro tras las elecciones 2026"
+description: "¿Subirán los impuestos a tus cuentas, depósitos y Letras tras el 29N? Comparamos con ejemplos reales cuánto pagarías de IRPF con las propuestas de PSOE, PP, Vox y Sumar."
 canonical: "https://capitaliafinanzas.com/blog/fiscalidad-ahorro-elecciones-2026"
 author: "Alberto Fortunato Martín"
 pubDate: 2026-11-27
@@ -86,43 +86,4 @@ Hay que distinguir entre **rentabilidad bruta** y **rentabilidad neta**.
 
 La **rentabilidad bruta** la marcan el BCE, que mantiene el tipo de depósito en el 2,50 % tras su subida de septiembre, el Euríbor y, en el caso de las Letras, las subastas del Tesoro Público. En la de noviembre, las Letras pagaron un 2,845 % a 6 meses y un 3,068 % a 12 meses, como detallamos en nuestra comparativa de <a href="/blog/cuenta-remunerada-vs-letras-del-tesoro-2026" style="color: #2563eb; text-decoration: underline;">cuenta remunerada vs. Letras del Tesoro en 2026</a>. Un nuevo Gobierno no modifica estos tipos de forma directa, aunque las expectativas sobre la política fiscal pueden influir de manera indirecta en el coste de financiación del Estado.
 
-La **rentabilidad neta** es la que te queda tras los impuestos, y esa sí depende del IRPF. Con 10.000 € al 3 % TAE, ganas 300 € brutos y hoy te quedan 243 € netos. Si tributaras al 0 %, como propone Vox para los primeros 6.000 € de ahorro, te quedarían los 300 €. En un depósito, un impuesto bancario más alto podría o no trasladarse a las ofertas de las entidades; es una incógnita que depende de cada banco.
-
-Una Letra del Tesoro a 12 meses comprada hoy se imputa en el ejercicio de su vencimiento, y le será de aplicación la norma vigente entonces.
-
----
-
-## ¿Conviene mover tus ahorros antes o después de votar?
-
-En general, **no por motivos fiscales**. Un cambio en el IRPF requiere una ley aprobada en el Parlamento, y antes hay que constituir las Cortes, investir a un presidente y tramitar la norma. Lo habitual es que los cambios se apliquen a partir del ejercicio siguiente a su aprobación, y no a los intereses ya generados.
-
-Qué sí conviene revisar, con independencia del resultado:
-
-- **Condiciones y comisiones:** comprueba si tu entidad mantiene el tipo promocional o te cobra mantenimiento, y revisa qué alternativas hay en nuestra selección de <a href="/blog/mejores-cuentas-remuneradas-2026" style="color: #2563eb; text-decoration: underline;">mejores cuentas remuneradas de 2026</a>.
-- **El límite del Fondo de Garantía de Depósitos:** cubre hasta 100.000 € por titular y entidad, según el [Banco de España](https://www.bde.es/). Si superas esa cifra en una misma entidad, valora repartirlo o revisar <a href="/blog/donde-guardar-el-fondo-de-emergencia-en-2026" style="color: #2563eb; text-decoration: underline;">dónde guardar el fondo de emergencia en 2026</a>.
-- **Vencimientos:** anota cuándo vencen tus Letras y depósitos, y cuándo terminan los tipos promocionales de tus cuentas.
-- **Tu situación fiscal:** repasa en la sede de la AEAT qué intereses y rendimientos figuran ya en tus datos fiscales.
-
-Evita tomar decisiones irreversibles solo por un programa electoral: las propuestas pueden cambiar durante la negociación, y no se sabe cuáles se aprobarán ni cuándo.
-
----
-
-## Preguntas frecuentes sobre impuestos al ahorro tras unas elecciones
-
-### ¿Pagaré más o menos impuestos por mis intereses el año que viene?
-
-Depende de qué normas se aprueben y de tu nivel de ahorro. Para los intereses de 2026 se aplica la escala vigente. Cualquier cambio requeriría una ley, y lo habitual es que afecte a ejercicios futuros.
-
-### ¿Pueden aplicar un cambio de impuestos a lo que ya he ganado?
-
-Con carácter general, los cambios tributarios se aplican a ejercicios futuros. La retroactividad de las normas fiscales está limitada, y la aplicación concreta dependería del texto aprobado.
-
-### ¿Cambiaría la tributación de mis Letras del Tesoro o depósitos ya contratados?
-
-Su rendimiento tributa en el ejercicio en que se imputa, con la norma vigente entonces. Por eso conviene conocer el calendario de tus vencimientos y revisar el efecto de cualquier cambio cuando se apruebe.
-
----
-
-👤 **Sobre el autor:** este artículo ha sido elaborado por Alberto Fortunato Martín, editor de Capitalia Finanzas. Contenido informativo y neutral basado en programas publicados y fuentes oficiales (Agencia Tributaria, Banco de España y Tesoro Público). Revisado el 27 de noviembre de 2026.
-
-⚠️ **Aviso legal:** este artículo tiene carácter meramente divulgativo y neutral, y no constituye asesoramiento financiero ni fiscal personalizado, ni una recomendación de voto. Las propuestas de los partidos proceden de sus programas y declaraciones recogidas por la prensa y pueden cambiar. Los ejemplos son ilustrativos. Consulta tu caso con un asesor fiscal colegiado.
+La **rentabilidad neta** es la que te queda tras los impuestos,
