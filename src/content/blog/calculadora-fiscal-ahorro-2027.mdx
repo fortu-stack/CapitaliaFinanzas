@@ -1,29 +1,187 @@
 ---
 title: "Calculadora Fiscal del Ahorro 2027: Simula tu IRPF y el Impacto del Nuevo Gobierno"
-description: "Simula cuánto pagas de IRPF por tus ahorros e inversiones en España y prueba escenarios fiscales para 2027 tras las elecciones y los cambios aprobados en el impuesto."
+description: "Simula cuánto pagas de IRPF por tus ahorros e inversiones en España, compara escenarios fiscales para 2027 y consulta los tramos del ahorro con ejemplos prácticos."
 pubDate: 2026-12-06
 ---
 
-Simula el rendimiento neto de tus ahorros o inversiones y compara el tipo efectivo actual frente a posibles escenarios fiscales en 2027 tras las elecciones generales y las medidas de IRPF en vigor.
+Simula el rendimiento neto de tus ahorros o inversiones y compara la escala vigente del ahorro en España frente a posibles escenarios fiscales de cara a 2027 tras las elecciones generales y las medidas en vigor.
 
-<div id="calc-fiscal-2027" style={{maxWidth: '680px', margin: '24px auto', padding: '24px', border: '1px solid #e2e8f0', borderRadius: '12px', background: '#ffffff', fontFamily: 'system-ui, -apple-system, sans-serif', boxShadow: '0 4px 12px rgba(0,0,0,0.04)'}}><p style={{marginTop: 0, fontSize: '1.35rem', fontWeight: 700, color: '#0f172a'}}>Calculadora Fiscal del Ahorro y Escenarios 2027</p><p style={{color: '#475569', fontSize: '0.95rem', marginBottom: '20px'}}>Ajusta tu ganancia prevista y prueba un escenario de variación fiscal para ver cuánto cambia tu neto real.</p><div style={{display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(190px, 1fr))', gap: '16px', marginBottom: '20px'}}><div><label htmlFor="ganancia-bruta" style={{display: 'block', fontWeight: 600, fontSize: '0.9rem', color: '#1e293b', marginBottom: '6px'}}>Ganancia / intereses brutos (€)</label><input type="number" id="ganancia-bruta" defaultValue="1500" min="0" step="50" style={{width: '100%', padding: '10px', border: '1px solid #cbd5e1', borderRadius: '8px', fontSize: '1rem', boxSizing: 'border-box'}} /></div><div><label htmlFor="escenario-fiscal" style={{display: 'block', fontWeight: 600, fontSize: '0.9rem', color: '#1e293b', marginBottom: '6px'}}>Escenario de simulación</label><select id="escenario-fiscal" defaultValue="vigente" style={{width: '100%', padding: '10px', border: '1px solid #cbd5e1', borderRadius: '8px', fontSize: '1rem', boxSizing: 'border-box', background: '#ffffff'}}><option value="vigente">Escala ahorro vigente (19% - 30%)</option><option value="alivio">Simulación rebaja (-2 pts en tramos)</option><option value="endurecimiento">Simulación subida (+2 pts en tramos)</option></select></div></div><div style={{background: '#f8fafc', border: '1px solid #e2e8f0', borderRadius: '10px', padding: '18px', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(140px, 1fr))', gap: '14px', textAlign: 'center'}}><div><span style={{display: 'block', fontSize: '0.8rem', color: '#64748b', textTransform: 'uppercase', letterSpacing: '0.03em'}}>Impuesto estimado</span><strong id="imp-estimado" style={{fontSize: '1.25rem', color: '#dc2626'}}>285,00 €</strong></div><div><span style={{display: 'block', fontSize: '0.8rem', color: '#64748b', textTransform: 'uppercase', letterSpacing: '0.03em'}}>Neto en bolsillo</span><strong id="neto-bolsillo" style={{fontSize: '1.35rem', color: '#16a34a'}}>1.215,00 €</strong></div><div><span style={{display: 'block', fontSize: '0.8rem', color: '#64748b', textTransform: 'uppercase', letterSpacing: '0.03em'}}>Diferencia vs vigente</span><strong id="dif-vigente" style={{fontSize: '1.25rem', color: '#2563eb'}}>0,00 €</strong></div></div><p id="nota-fiscal" style={{marginTop: '14px', marginBottom: 0, fontSize: '0.85rem', color: '#475569'}}>Escala de referencia del ahorro en territorio común: 19% hasta 6.000 €, 21% hasta 50.000 €, 23% hasta 200.000 €, 27% hasta 300.000 € y 30% desde 300.000 €.</p></div>
+<div id="calc-fiscal-2027" style={{maxWidth: '700px', margin: '24px auto', padding: '24px', border: '1px solid #e2e8f0', borderRadius: '14px', background: '#ffffff', fontFamily: 'system-ui, -apple-system, sans-serif', boxShadow: '0 6px 18px rgba(15,23,42,0.05)'}}>
+  <p style={{marginTop: 0, marginBottom: '6px', fontSize: '1.35rem', fontWeight: 700, color: '#0f172a'}}>Calculadora Fiscal del Ahorro y Escenarios 2027</p>
+  <p style={{color: '#475569', fontSize: '0.95rem', marginTop: 0, marginBottom: '16px'}}>Introduce tu ganancia bruta prevista o pulsa un importe rápido y prueba distintos escenarios fiscales.</p>
 
-<script dangerouslySetInnerHTML={{__html: `(function(){const gEl=document.getElementById('ganancia-bruta'),eEl=document.getElementById('escenario-fiscal');if(!gEl||!eEl)return;function calcBase(g,delta){if(g<=0)return 0;const tramos=[[6000,0.19],[50000,0.21],[200000,0.23],[300000,0.27],[Infinity,0.30]];let tax=0,prev=0;for(const[lim,rate]of tramos){if(g>prev){const base=Math.min(g,lim)-prev;const adj=Math.max(0.05,rate+delta);tax+=base*adj;prev=lim}else break}return tax}function fmt(n){return n.toLocaleString('es-ES',{minimumFractionDigits:2,maximumFractionDigits:2})+' €'}function run(){const g=Math.max(0,parseFloat(gEl.value)||0);const mode=eEl.value;const delta=mode==='alivio'?-0.02:(mode==='endurecimiento'?0.02:0);const baseTax=calcBase(g,0);const simTax=calcBase(g,delta);const net=g-simTax;const diff=baseTax-simTax;document.getElementById('imp-estimado').textContent=fmt(simTax);document.getElementById('neto-bolsillo').textContent=fmt(net);const dEl=document.getElementById('dif-vigente');dEl.textContent=(diff>0?'+':'')+fmt(diff);dEl.style.color=diff>0?'#16a34a':(diff<0?'#dc2626':'#2563eb')}gEl.addEventListener('input',run);eEl.addEventListener('change',run);run()})();`}} />
+  <div style={{display: 'flex', flexWrap: 'wrap', gap: '8px', marginBottom: '16px'}}>
+    <button type="button" data-preset="1000" style={{padding: '6px 12px', borderRadius: '999px', border: '1px solid #cbd5e1', background: '#f8fafc', color: '#1e293b', fontSize: '0.85rem', fontWeight: 600, cursor: 'pointer'}}>1.000 € ganancia</button>
+    <button type="button" data-preset="6000" style={{padding: '6px 12px', borderRadius: '999px', border: '1px solid #cbd5e1', background: '#f8fafc', color: '#1e293b', fontSize: '0.85rem', fontWeight: 600, cursor: 'pointer'}}>6.000 € ganancia</button>
+    <button type="button" data-preset="15000" style={{padding: '6px 12px', borderRadius: '999px', border: '1px solid #cbd5e1', background: '#f8fafc', color: '#1e293b', fontSize: '0.85rem', fontWeight: 600, cursor: 'pointer'}}>15.000 € ganancia</button>
+    <button type="button" data-preset="50000" style={{padding: '6px 12px', borderRadius: '999px', border: '1px solid #cbd5e1', background: '#f8fafc', color: '#1e293b', fontSize: '0.85rem', fontWeight: 600, cursor: 'pointer'}}>50.000 € ganancia</button>
+  </div>
 
-## ¿Qué está en juego en el IRPF y la fiscalidad de cara a 2027?
+  <div style={{display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(210px, 1fr))', gap: '16px', marginBottom: '20px'}}>
+    <div>
+      <label htmlFor="ganancia-bruta" style={{display: 'block', fontWeight: 600, fontSize: '0.9rem', color: '#1e293b', marginBottom: '6px'}}>Ganancia / intereses brutos (€)</label>
+      <input type="number" id="ganancia-bruta" defaultValue="1500" min="0" step="50" style={{width: '100%', padding: '10px 12px', border: '1px solid #cbd5e1', borderRadius: '8px', fontSize: '1rem', boxSizing: 'border-box', color: '#0f172a'}} />
+    </div>
+    <div>
+      <label htmlFor="escenario-fiscal" style={{display: 'block', fontWeight: 600, fontSize: '0.9rem', color: '#1e293b', marginBottom: '6px'}}>Escenario de simulación</label>
+      <select id="escenario-fiscal" defaultValue="vigente" style={{width: '100%', padding: '10px 12px', border: '1px solid #cbd5e1', borderRadius: '8px', fontSize: '1rem', boxSizing: 'border-box', background: '#ffffff', color: '#0f172a'}}>
+        <option value="vigente">Escala ahorro vigente (19% - 30%)</option>
+        <option value="alivio">Simulación rebaja (-2 pts en tramos)</option>
+        <option value="endurecimiento">Simulación subida (+2 pts en tramos)</option>
+      </select>
+    </div>
+  </div>
 
-Tras las elecciones generales del 29 de noviembre de 2026 y las medidas fiscales de fin de año vinculadas al IRPF y a 2027, muchos ahorradores quieren comprobar cómo impactan las reglas actuales y qué supondrían hipotéticos ajustes en los tramos del ahorro.
+  <div style={{background: '#f8fafc', border: '1px solid #e2e8f0', borderRadius: '10px', padding: '18px', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(145px, 1fr))', gap: '14px', textAlign: 'center'}}>
+    <div>
+      <span style={{display: 'block', fontSize: '0.78rem', color: '#64748b', textTransform: 'uppercase', letterSpacing: '0.04em'}}>Impuesto estimado</span>
+      <strong id="imp-estimado" style={{fontSize: '1.25rem', color: '#dc2626'}}>285,00 €</strong>
+    </div>
+    <div>
+      <span style={{display: 'block', fontSize: '0.78rem', color: '#64748b', textTransform: 'uppercase', letterSpacing: '0.04em'}}>Neto en bolsillo</span>
+      <strong id="neto-bolsillo" style={{fontSize: '1.35rem', color: '#16a34a'}}>1.215,00 €</strong>
+    </div>
+    <div>
+      <span style={{display: 'block', fontSize: '0.78rem', color: '#64748b', textTransform: 'uppercase', letterSpacing: '0.04em'}}>Tipo efectivo</span>
+      <strong id="tipo-efectivo" style={{fontSize: '1.25rem', color: '#0f172a'}}>19,00 %</strong>
+    </div>
+    <div>
+      <span style={{display: 'block', fontSize: '0.78rem', color: '#64748b', textTransform: 'uppercase', letterSpacing: '0.04em'}}>Diferencia vs vigente</span>
+      <strong id="dif-vigente" style={{fontSize: '1.25rem', color: '#2563eb'}}>0,00 €</strong>
+    </div>
+  </div>
 
-* **Base imponible del ahorro en régimen común:** Los rendimientos de cuentas, depósitos, letras o ganancias patrimoniales siguen la escala del ahorro (del 19 % al 30 %) en el territorio de régimen común.
-* **Propuestas frente a normativa en vigor:** Hasta que una medida se aprueba y entra en vigor, la referencia práctica de cálculo sigue siendo la escala vigente.
-* **Preparación para enero y la próxima Renta:** Simular tus ganancias brutas con antelación te permite estimar el impacto fiscal y organizar mejor tu liquidez y productos de ahorro.
+  <p id="nota-fiscal" style={{marginTop: '14px', marginBottom: 0, fontSize: '0.85rem', color: '#475569', lineHeight: 1.5}}>Escala progresiva de referencia del ahorro en territorio común: 19 % hasta 6.000 €, 21 % de 6.000 € a 50.000 €, 23 % de 50.000 € a 200.000 €, 27 % de 200.000 € a 300.000 € y 30 % desde 300.000 €.</p>
+</div>
 
-Si quieres ampliar el contexto económico y político del bolsillo y el ahorro, consulta nuestro análisis sobre el <a href="/blog/ganan-pp-y-vox-giro-economico-bolsillo-ahorro" style="color: #2563eb; text-decoration: underline;">giro económico y ahorro tras las elecciones</a>.
+<script is:inline>{`
+(function() {
+  function calcBase(g, delta) {
+    if (g <= 0) return 0;
+    var tramos = [
+      [6000, 0.19],
+      [50000, 0.21],
+      [200000, 0.23],
+      [300000, 0.27],
+      [Infinity, 0.30]
+    ];
+    var tax = 0;
+    var prev = 0;
+    for (var i = 0; i < tramos.length; i++) {
+      var lim = tramos[i][0];
+      var rate = tramos[i][1];
+      if (g > prev) {
+        var base = Math.min(g, lim) - prev;
+        var adj = Math.max(0.05, rate + delta);
+        tax += base * adj;
+        prev = lim;
+      } else {
+        break;
+      }
+    }
+    return tax;
+  }
+
+  function fmtEur(n) {
+    return n.toLocaleString('es-ES', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + ' €';
+  }
+
+  function fmtPct(n) {
+    return n.toLocaleString('es-ES', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + ' %';
+  }
+
+  function runCalc() {
+    var gEl = document.getElementById('ganancia-bruta');
+    var eEl = document.getElementById('escenario-fiscal');
+    var impEl = document.getElementById('imp-estimado');
+    var netEl = document.getElementById('neto-bolsillo');
+    var effEl = document.getElementById('tipo-efectivo');
+    var difEl = document.getElementById('dif-vigente');
+    if (!gEl || !eEl || !impEl || !netEl || !effEl || !difEl) return;
+
+    var rawVal = parseFloat(gEl.value);
+    var g = isNaN(rawVal) || rawVal < 0 ? 0 : rawVal;
+    var mode = eEl.value || 'vigente';
+    var delta = mode === 'alivio' ? -0.02 : (mode === 'endurecimiento' ? 0.02 : 0);
+
+    var baseTax = calcBase(g, 0);
+    var simTax = calcBase(g, delta);
+    var net = g - simTax;
+    var diff = baseTax - simTax;
+    var effRate = g > 0 ? (simTax / g) * 100 : (mode === 'alivio' ? 17 : (mode === 'endurecimiento' ? 21 : 19));
+
+    impEl.textContent = fmtEur(simTax);
+    netEl.textContent = fmtEur(net);
+    effEl.textContent = fmtPct(effRate);
+    difEl.textContent = (diff > 0 ? '+' : '') + fmtEur(diff);
+    difEl.style.color = diff > 0 ? '#16a34a' : (diff < 0 ? '#dc2626' : '#2563eb');
+  }
+
+  document.addEventListener('input', function(ev) {
+    if (ev.target && ev.target.id === 'ganancia-bruta') {
+      runCalc();
+    }
+  });
+
+  document.addEventListener('change', function(ev) {
+    if (ev.target && ev.target.id === 'escenario-fiscal') {
+      runCalc();
+    }
+  });
+
+  document.addEventListener('click', function(ev) {
+    var btn = ev.target && ev.target.closest ? ev.target.closest('[data-preset]') : null;
+    if (!btn) return;
+    var gEl = document.getElementById('ganancia-bruta');
+    if (!gEl) return;
+    gEl.value = btn.getAttribute('data-preset');
+    runCalc();
+  });
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', runCalc);
+  } else {
+    runCalc();
+  }
+  setTimeout(runCalc, 150);
+})();
+`}</script>
+
+## Tramos actuales del IRPF del ahorro en España y ejemplos reales
+
+En el territorio de régimen común, los intereses de cuentas remuneradas, depósitos, letras del Tesoro, dividendos y ganancias patrimoniales tributan de forma progresiva en la **base imponible del ahorro**.
+
+| Tramo de ganancia del ahorro | Tipo vigente | Ejemplo de impuesto en el tramo |
+| :--- | :---: | :--- |
+| Hasta 6.000 € | **19 %** | 1.000 € de ganancia = 190 € de IRPF |
+| De 6.000 € a 50.000 € | **21 %** | El exceso sobre 6.000 € tributa al 21 % |
+| De 50.000 € a 200.000 € | **23 %** | El exceso sobre 50.000 € tributa al 23 % |
+| De 200.000 € a 300.000 € | **27 %** | El exceso sobre 200.000 € tributa al 27 % |
+| Más de 300.000 € | **30 %** | El exceso sobre 300.000 € tributa al 30 % |
+
+## ¿Qué está en juego con el nuevo escenario político y fiscal de cara a 2027?
+
+Tras las elecciones generales del 29 de noviembre de 2026 y la entrada en vigor de las medidas fiscales de cierre de año, los ahorradores prestan atención tanto a las reglas ya aprobadas como a las posibles propuestas de la nueva etapa parlamentaria.
+
+* **Distinción entre anuncios y ley aprobada:** Hasta que un cambio en tramos, retenciones o incentivos al ahorro se aprueba y publica oficialmente, el cálculo real se rige por la normativa vigente.
+* **Diferencia entre base general y base del ahorro:** Las reformas en tramos autonómicos o retenciones del trabajo no modifican por sí solas la escala estatal de la base del ahorro, salvo que se apruebe un cambio específico para este impuesto.
+* **Planificación práctica al cerrar el año:** Revisar el rendimiento neto antes de que empiece enero te ayuda a comprobar si tu dinero está rindiendo de verdad por encima de la inflación y de las comisiones.
+
+Si quieres ampliar el contexto económico del bolsillo tras la cita electoral, consulta nuestro análisis sobre el <a href="/blog/ganan-pp-y-vox-giro-economico-bolsillo-ahorro" style="color: #2563eb; text-decoration: underline;">giro económico y ahorro tras las elecciones</a>.
+
+## Claves para optimizar el rendimiento neto de tu ahorro
+
+* **Compara siempre TAE neta, no solo bruta:** Un 3,20 % TAE en el primer tramo deja un rendimiento neto aproximado del 2,59 % tras el 19 % de IRPF; si el capital o las ganancias suben, el tipo efectivo crece.
+* **Vigila las comisiones ocultas:** Una comisión de mantenimiento o custodia puede comerse una parte relevante del interés neto en saldos pequeños.
+* **Diferencia tributación por producto:** Los intereses de cuentas y depósitos tributan al generarse o cobrarse, mientras que en otros vehículos de inversión la fiscalidad puede diferirse según el producto y el momento de transmisión o reembolso.
 
 ## Preguntas frecuentes
 
-### ¿La calculadora aplica una reforma fiscal ya aprobada para el ahorro?
-No: utiliza la escala del ahorro vigente como referencia y permite simular variaciones hipotéticas para ver cómo cambiaría el impuesto y el neto estimado.
+### ¿Por qué el banco suele retener el 19 % al pagar intereses aunque luego pague más en la Renta?
+Porque el 19 % es el tipo de retención inicial estándar sobre los rendimientos del capital mobiliario; si tus ganancias totales del ahorro superan los 6.000 € en el año, el tramo adicional (21 %, 23 %, 27 % o 30 %) se regulariza al presentar la declaración del IRPF.
 
-### ¿Qué debo tener en cuenta al subir este archivo en GitHub?
-Súbelo como `calculadora-fiscal-ahorro-2027.mdx`, comprueba que se despliega en `/blog/calculadora-fiscal-ahorro-2027` sin barra final y no modifiques ninguno de los 6 artículos que están en su ventana de observación.
+### ¿La calculadora aplica una reforma fiscal ya aprobada para 2027?
+No: parte de la escala progresiva del ahorro vigente en territorio común y te permite probar escenarios simulados (-2 puntos o +2 puntos en tramos) para medir su impacto teórico en tu ganancia neta.
+
+### ¿Se pagan impuestos sobre todo el dinero ahorrado o solo sobre la ganancia?
+Solo se tributa sobre la **ganancia o rendimiento obtenido** (intereses, cupones o plusvalías), nunca sobre el capital principal que ya tenías ahorrado.
