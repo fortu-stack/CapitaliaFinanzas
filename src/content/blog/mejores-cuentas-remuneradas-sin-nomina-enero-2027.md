@@ -2,7 +2,7 @@
 title: "Mejores cuentas remuneradas sin nómina enero 2027: TAE real"
 description: "Compara cuentas remuneradas sin nómina para enero 2027: TAE, límites, FGD y letra pequeña. Calcula cuánto te queda tras Hacienda."
 pubDate: "2026-12-09"
-category: "Ahorro y Cuentas"
+category: "inversion"
 tags: ["cuentas remuneradas", "ahorro sin nómina", "TAE", "intereses y Hacienda", "enero 2027"]
 ---
 
