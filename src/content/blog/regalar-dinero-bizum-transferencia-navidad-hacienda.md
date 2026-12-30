@@ -79,6 +79,8 @@ Que dejan de ser "pequeños" a efectos prácticos. Las donaciones del mismo dona
 
 No. El dinero que recibes como regalo **no tributa en el IRPF** sino en el **Impuesto sobre Sucesiones y Donaciones**, que se paga a tu comunidad autónoma. Quien regala tampoco se lo deduce en su Renta.
 
+<div class="ml-embedded" data-form="eeFBln"></div>
+
 ---
 
 *Contenido informativo. No sustituye al asesoramiento fiscal personalizado. La normativa del ISD depende de cada comunidad autónoma y puede cambiar. Consulta con tu comunidad o con un asesor antes de actuar.*
