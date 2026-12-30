@@ -126,27 +126,6 @@ Cuando han pasado al menos seis meses desde el vencimiento y cumples los requisi
 
 Puedes intentarlo, pero es arriesgado: la aportación cuenta en el año en que queda registrada, y una orden tramitada en enero pasa a 2027. Hazla con margen y guarda el justificante con fecha.
 
-<style type="text/css">@import url("https://assets.mlcdn.com/fonts.css?version=1798528");</style>
-<style type="text/css">
-  .ml-form-embedSubmitLoad { display: inline-block; width: 20px; height: 20px; }
-  .g-recaptcha { transform: scale(1); -webkit-transform: scale(1); transform-origin: 0 0; -webkit-transform-origin: 0 0; }
-  .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); border: 0; }
-  .ml-form-embedSubmitLoad:after { content: " "; display: block; width: 11px; height: 11px; margin: 1px; border-radius: 50%; border: 4px solid #fff; border-color: #0B1221 #0B1221 #0B1221 transparent; animation: ml-form-embedSubmitLoad 1.2s linear infinite; }
-  @keyframes ml-form-embedSubmitLoad { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
-  #mlb2-50486256.ml-form-embedContainer { box-sizing: border-box; display: table; margin: 24px auto; position: static; width: 100% !important; }
-  #mlb2-50486256.ml-form-embedContainer h4, #mlb2-50486256.ml-form-embedContainer p, #mlb2-50486256.ml-form-embedContainer span, #mlb2-50486256.ml-form-embedContainer button { text-transform: none !important; letter-spacing: normal !important; }
-  #mlb2-50486256.ml-form-embedContainer .ml-form-embedWrapper { background-color: #f6f6f6; border-width: 2px; border-color: #c4d0de; border-radius: 12px; border-style: solid; box-sizing: border-box; display: inline-block !important; margin: 0; padding: 0; position: relative; }
-  #mlb2-50486256.ml-form-embedContainer .ml-form-embedWrapper.embedPopup, #mlb2-50486256.ml-form-embedContainer .ml-form-embedWrapper.embedDefault { width: 475px; }
-  #mlb2-50486256.ml-form-embedContainer .ml-form-embedWrapper.embedForm { max-width: 475px; width: 100%; }
-  #mlb2-50486256.ml-form-embedContainer .ml-form-align-center { text-align: center; }
-  #mlb2-50486256.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody, #mlb2-50486256.ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody { padding: 20px 20px 0 20px; }
-  #mlb2-50486256.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedContent, #mlb2-50486256.ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody .ml-form-successContent { text-align: left; margin: 0 0 20px 0; }
-  #mlb2-50486256.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedContent h4, #mlb2-50486256.ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody .ml-form-successContent h4 { color: #111827; font-family: Tahoma, Geneva, sans-serif; font-size: 30px; font-weight: 700; margin: 0 0 10px 0; text-align: left; word-break: break-word; }
-  #mlb2-50486256.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedContent p, #mlb2-50486256.ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody .ml-form-successContent p { color: #4B5563; font-family: 'Open Sans', Arial, Helvetica, sans-serif; font-size: 14px; font-weight: 400; line-height: 20px; margin: 0 0 10px 0; text-align: left; }
-  #mlb2-50486256.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody form { margin: 0; width: 100%; }
-  #mlb2-50486256.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-formContent { margin: 0 0 20px 0; width: 100%; }
-  #mlb2-50486256.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow { margin: 0 0 10px 0; width: 100%; }
-  #mlb2-50486256.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow.ml-last-item { margin: 0; }
-  #mlb2-50486256.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow input { background-color: #ffffff !important; color: #333333 !important; border-color: #cccccc; border-radius: 4px !important; border-style: solid !important; border-width: 1px !important; font-family: 'Open Sans', Arial, Helvetica, sans-serif; font-size: 14px !important; height: auto; line-height: 21px !important; margin: 0; padding: 10px 10px !important; width: 100% !important; box-sizing: border-box !important; max-width: 100% !important; }
-  #mlb2-50486256.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedSubmit { margin: 0 0 20px 0; float: left; width: 100%; }
-  #mlb2-50486256.ml-form-embedContainer .ml-form-embedWrapper
+---
+
+*Contenido informativo. No sustituye al asesoramiento fiscal personalizado. Los incentivos dependen de cada situación y de la normativa vigente. Consulta con tu gestor o asesor antes de actuar.*
