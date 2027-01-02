@@ -1,5 +1,5 @@
 ---
-title: "¿Te la juegas en 2027? Tipos al 2,75 %, inflación del 3,5 % y qué hacer YA con tu dinero"
+title: "Te la juegas en 2027: tipos al 2,75 %, inflación del 3,5 % y qué hacer YA con tu dinero"
 description: "Hipotecas +86 €/mes, Euríbor en el 3,33 % e inflación por encima del 3 %. Descubre qué pasará en 2027 y el plan exacto para que tu ahorro no pierda valor."
 author: "Alberto Fortunato Martín"
 pubDate: "2027-01-02"
