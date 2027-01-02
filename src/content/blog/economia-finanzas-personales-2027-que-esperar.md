@@ -3,7 +3,7 @@ title: "¿Te la juegas en 2027? Tipos al 2,75 %, inflación del 3,5 % y qué hac
 description: "Hipotecas +86 €/mes, Euríbor en el 3,33 % e inflación por encima del 3 %. Descubre qué pasará en 2027 y el plan exacto para que tu ahorro no pierda valor."
 author: "Alberto Fortunato Martín"
 pubDate: "2027-01-02"
-category: "economia"
+category: "inversion"
 tags: ["economia 2027", "finanzas personales 2027", "tipos de interes 2027", "inflacion 2027", "ahorro 2027", "cuentas remuneradas", "Letras del Tesoro", "Hacienda 2027"]
 ---
 
